@@ -13,7 +13,12 @@ jobs:
     runs-on: ${{ matrix.os }}
     steps:
       - name: Check out tap
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+      - name: Set up Homebrew on Linux
+        if: runner.os == 'Linux'
+        run: |
+          NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+          echo /home/linuxbrew/.linuxbrew/bin >> "$GITHUB_PATH"
       - name: Tap repository
         run: brew tap l3aro/tap
       - name: Audit formula

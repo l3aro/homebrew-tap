@@ -7,19 +7,18 @@ class PerkWorkbench < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/l3aro/perk-workbench/releases/download/v0.11.1/perk-workbench-darwin-arm64.tar.gz"
-      sha256 "e04be04d4a0a443e95b77ae3c2314363119b20effc8b852604937b1c7a73a5ff"
+      sha256 "746fe7f8022943b4990468d904ca345cf6488e0065e88ba7832d766c4a708367"
     else
       odie "perk-workbench currently supports Apple Silicon macOS only"
     end
   end
-
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/l3aro/perk-workbench/releases/download/v0.11.1/perk-workbench-linux-arm64.tar.gz"
-      sha256 "63a9761f0e87d0f2d05bfb9ab5abc0536e15537d055b087ebab892349b1c28c8"
+      sha256 "97e15ba77f9521328efd6f0ded7935d3afc59fee8b155100a4b57c370520faef"
     else
       url "https://github.com/l3aro/perk-workbench/releases/download/v0.11.1/perk-workbench-linux-amd64.tar.gz"
-      sha256 "789da9420a10f4e3c648a76f2be4deea7425cec5b3c108815a7386f763b373a3"
+      sha256 "9bca16696e0703c9e77dc740de8d7dd54931bbc26dc05c91b1744b3ee4861f78"
     end
   end
 
