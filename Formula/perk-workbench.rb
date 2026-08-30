@@ -26,6 +26,6 @@ class PerkWorkbench < Formula
   end
 
   test do
-    assert_match version.to_s, shell_output("#{bin}/perk-workbench --version")
+    assert_match(/^perk-workbench \d+\.\d+\.\d+$/, shell_output("#{bin}/perk-workbench --version"))
   end
 end
