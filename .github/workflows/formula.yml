@@ -14,11 +14,13 @@ jobs:
     steps:
       - name: Check out tap
         uses: actions/checkout@v4
+      - name: Tap repository
+        run: brew tap l3aro/tap
       - name: Audit formula
-        run: brew audit --new --formula --online Formula/perk-workbench.rb
+        run: brew audit --new --formula --online l3aro/tap/perk-workbench
       - name: Check formula style
-        run: brew style Formula/perk-workbench.rb
+        run: brew style l3aro/tap/perk-workbench
       - name: Install formula
-        run: brew install Formula/perk-workbench.rb
+        run: brew install l3aro/tap/perk-workbench
       - name: Test formula
-        run: brew test perk-workbench
+        run: brew test l3aro/tap/perk-workbench
