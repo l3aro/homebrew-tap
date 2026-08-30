@@ -1,7 +1,6 @@
 class PerkWorkbench < Formula
   desc "Terminal UI for exploring databases"
   homepage "https://github.com/l3aro/perk-workbench"
-  version "0.11.1"
   license "MIT"
 
   on_macos do
